@@ -24,6 +24,8 @@
 
 ### Task Management Cmdlets
 
+## Coreutiles (uutils)
+
 ## Linux Terminal Commands
 
 ### System Information Commands
@@ -467,150 +469,78 @@ Diskcomp
 
 Diskcopy
 
-Diskedit
-
-DiskPart
-
-Active
-
-Add
-
-Assign
-
-Attach vdisk
-
-Attributes
-
-Attributes disk
-
-Attributes volume
-
-Automount
-
-Break
-
-Clean
-
-Compact vdisk
-
-Convert
-
-Convert basic
-
-Convert dynamic
-
-Convert gpt
-
-Convert mbr
-
-Create
-
-Create partition
-
-Create partition efi
-
-Create partition extended
-
-Create partition logical
-
-Create partition msr
-
-Create partition primary
-
-Create volume
-
-Create volume raid
-
-Create volume simple
-
-Create volume stripe
-
-Create volume mirror
-
-Create vdisk
-
-Delete
-
-Delete disk
-
-Delete partition
-
-Delete volume
-
-Detach vdisk
-
+* Diskedit
+* DiskPart
+  * Active
+  * Add
+  * Assign
+  * Attach vdisk
+  * Attributes
+    * Attributes disk
+    * Attributes volume
+  * Automount
+  * Break
+  * Clean
+  * Compact vdisk
+  * Convert
+    * Convert basic
+    * Convert dynamic
+    * Convert gpt
+    * Convert mbr
+  * Create
+    * Create partition
+      * Create partition efi
+      * Create partition extended
+      * Create partition logical
+      * Create partition msr
+      * Create partition primary
+    * Create volume
+      * Create volume raid
+      * Create volume simple
+      * Create volume stripe
+      * Create volume mirror
+    * Create vdisk
+  * Delete
+    * Delete disk
+    * Delete partition
+    * Delete volume
+  * Detach vdisk
 Detail
-
 Detail disk
-
 Detail partition
-
 Detail volume
-
 Detail vdisk
-
 Exit
-
 Expand vdisk
-
 Extend
-
 Filesystems
-
 Format
-
 GPT
-
 Help
-
 Import
-
 Inactive
-
 List
-
 Merge vdisk
-
 Offline
-
 Offline disk
-
 Offline volume
-
 Online
-
 Online disk
-
 Online volume
-
 Recover
-
 Rem
-
 Remove
-
 Repair
-
 Rescan
-
 Retain
-
 San
-
 Select
-
 Select disk
-
 Select partition
-
 Select volume
-
 Select vdisk
-
 Setid
-
 Shrink
-
 Uniqueid
 
 Diskperf
@@ -618,21 +548,13 @@ Diskperf
 DiskRAID
 
 Diskshadow
-
 Add
-
 Begin backup
-
 Begin restore
-
 Break
-
 Create
-
 Delete shadows
-
 End backup
-
 End restore
 
 Exec
@@ -644,11 +566,8 @@ Expose
 Import
 
 List
-
 List writers
-
 List shadows
-
 List providers
 
 Load metadata
@@ -660,13 +579,9 @@ Reset
 Revert
 
 Set
-
 Set context
-
 Set option
-
 Set verbose
-
 Set metadata
 
 Simulate restore
@@ -688,23 +603,16 @@ Driverquery
 Dsacls
 
 Dsadd
-
 Dsadd computer
-
 Dsadd contact
-
 Dsadd group
-
 Dsadd ou
-
 Dsadd user
-
 Dsadd quota
 
 Dsamain
 
 Dsdbutil
-
 authoritative restore
 
 files
@@ -716,25 +624,15 @@ semantic database analysis
 snapshot
 
 Dsget
-
 Dsget computer
-
 Dsget contact
-
 Dsget group
-
 Dsget ou
-
 Dsget server
-
 Dsget user
-
 Dsget subnet
-
 Dsget site
-
 Dsget quota
-
 Dsget partition
 
 Dsmgmt
@@ -760,46 +658,29 @@ security account management
 set DSRM password
 
 Dsmod
-
 Dsmod computer
-
 Dsmod contact
-
 Dsmod group
-
 Dsmod ou
-
 Dsmod server
-
 Dsmod user
-
 Dsmod quota
-
 Dsmod partition
 
 Dsmove
 
 Dsquery
-
 Dsquery computer
-
 Dsquery contact
-
 Dsquery group
-
 Dsquery ou
-
 Dsquery site
-
 Dsquery server
-
 Dsquery user
-
 Dsquery quota
-
 Dsquery partition
 
-``Dsquery \*``
+`Dsquery *`
 
 Dsrm
 
@@ -812,19 +693,12 @@ Endlocal
 Erase
 
 Esentutl
-
 Esentutl /defragmentation
-
 Esentutl /recovery
-
 Esentutl /integrity
-
 Esentutl /checksum
-
 Esentutl /repair
-
 Esentutl /file dump
-
 Esentutl /copy file
 
 Eventcreate
@@ -844,63 +718,34 @@ Extract
 Fc
 
 Filescrn
-
 Filescrn filegroup
-
 Filescrn filegroup list
-
 Filescrn filegroup add
-
 Filescrn filegroup modify
-
 Filescrn filegroup delete
-
 Filescrn filegroup import
-
 Filescrn filegroup export
-
 Filescrn screen
-
 Filescrn screen list
-
 Filescrn screen add
-
 Filescrn screen modify
-
 Filescrn screen delete
-
 Filescrn exception
-
 Filescrn exception list
-
 Filescrn exception add
-
 Filescrn exception modify
-
 Filescrn exception delete
-
 Filescrn template
-
 Filescrn template list
-
 Filescrn template add
-
 Filescrn template modify
-
 Filescrn template delete
-
 Filescrn template import
-
 Filescrn template export
-
 Filescrn admin
-
 Filescrn admin options
-
 Filescrn admin defaults
-
 Filescrn notification
-
 Configuration files for notifications in File Server Resource Manager
 
 Find
@@ -922,119 +767,63 @@ Format
 Freedisk
 
 Fsutil
-
 Fsutil 8dot3name
-
 Fsutil behavior
-
 Fsutil dirty
-
 Fsutil file
-
 Fsutil fsinfo
-
 Fsutil hardlink
-
 Fsutil objectid
-
 Fsutil quota
-
 Fsutil repair
-
 Fsutil reparsepoint
-
 Fsutil resource
-
 Fsutil sparse
-
 Fsutil transaction
-
 Fsutil usn
-
 Fsutil volume
 
 Ftp
-
 Ftp: ?
-
 Ftp: !
-
 Ftp: append
-
 Ftp: ascii
-
 Ftp: bell
-
 Ftp: bye
-
 Ftp: binary
-
 Ftp: cd
-
 Ftp: close
-
 Ftp: debug
-
 Ftp: delete
-
 Ftp: dir
-
 Ftp: disconnect
-
 Ftp: get
-
 Ftp: glob
-
 Ftp: hash
-
 Ftp: lcd
-
 Ftp: literal
-
 Ftp: ls
-
 Ftp: mdelete
-
 Ftp: mdir
-
 Ftp: mget
-
 Ftp: mkdir
-
 Ftp: mls
-
 Ftp: mput
-
 Ftp: open
-
 Ftp: prompt
-
 Ftp: put
-
 Ftp: pwd
-
 Ftp: quit
-
 Ftp: quote
-
 Ftp: recv
-
 Ftp: remotehelp
-
 Ftp: rename
-
 Ftp: rmdir
-
 Ftp: send
-
 Ftp: status
-
 Ftp: trace
-
 Ftp: type
-
 Ftp: user
-
 Ftp: verbose
 
 Ftype
