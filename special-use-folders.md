@@ -2101,6 +2101,52 @@ sconfig.cmd<br>
 
 Some features/roles not available. 2008 Core can't be converted, 2012 can change core, full, minimal interfaces.
 
+Control Panel\System and Security\Windows tools
+
+"Server Core App Compatibility Feature on Demand (FOD)"
+
+- Microsoft Management Console (mmc.exe)
+- Event Viewer (Eventvwr.msc)
+- Performance Monitor (PerfMon.exe)
+- Resource Monitor (Resmon.exe)
+- Device Manager (Devmgmt.msc)
+- File Explorer (Explorer.exe)
+- Windows PowerShell (Powershell\_ISE.exe)
+- Disk Management (Diskmgmt.msc)
+- Failover Cluster Manager (CluAdmin.msc) - Requires addition of the Failover Clustering Windows Server feature first.
+
+See link for more information:
+
+[https://docs.microsoft.com/en-us/windows-server/get-started-19/install-fod-19](https://docs.microsoft.com/en-us/windows-server/get-started-19/install-fod-19)
+
+
+
+configure SAN using GUI tools as well with iscsicpl.exe and mpiocpl.exe
+
+
+
+Some of the things Corefig/CoreConfig has:
+
+- Server renaming and domain joining
+- Role and feature management
+- Service control
+- Remote Desktop Host and WinRM configuration
+- Windows Update settings
+- Display settings configuration
+- Windows firewall settings
+- Driver installation
+- Regional settings (keyboard, date and time)
+- Add Programs
+- Network card settings, including TCP/IP
+- Proxy configuration
+- Local group membership
+- Share management
+- iSCSI Configuration (connecting to remote targets)
+- View, start, and stop virtual machines
+- Windows Server licensing
+
+sconfig uses a VBS script for Windows update.
+
 ### Other System Apps
 
 #### from System Configuration (msconfig), Tools, Launch
