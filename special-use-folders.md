@@ -1721,6 +1721,10 @@ To Make Documents as Default Folder to Open by Windows Explorer upon Launching<b
 To Make Computer as Default Folder to Open by Windows Explorer upon Launching<br>
 `%SystemRoot%\explorer.exe /n,::{450D8FBA-AD25-11D0-98A8-0800361B1103}`
 
+Store Demo mode service<br>
+The Retail Demo service controls device activity while the device is in retail demo mode.
+`C:\WINDOWS\System32\svchost.exe -k rdxgroup`
+
 `C:\Windows`
 
 `bfsvc.exe` Boot File Servicing Utility
